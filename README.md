@@ -1,7 +1,5 @@
 <h1 align="center">RICHARD</h1>
 
----
-
 ## ONGOING PUBLIC PROJECTS
 
 * **PETSYNC** : A fullstack multimodal RAG architecture that translates visual canine skin conditions into localized Indian treatment protocols. Built using a contrastive linear projection bridge between Inhouse ViT and BERT models , backed by a knowledge grounded Maker Checker data synthesis pipeline.
