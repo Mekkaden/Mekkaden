@@ -1,7 +1,5 @@
 <h1 align="center">RICHARD</h1>
 
->  I Love to Build Clean and Usable Projects.
-
 ---
 
 ## ONGOING PUBLIC PROJECTS
