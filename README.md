@@ -4,7 +4,7 @@
 
 * **PROJECT ULTIMATUM** : Project Ultimatum is a high-performance web application built for serious athletes to track progressive overload and mechanical tension. Engineered with Next.js, React, and Prisma, it features real-time 1RM (One Rep Max) calculation, dynamic data visualization, and a brutalist, distraction-free UI
 
-* **PETSYNC** : A fullstack multimodal RAG architecture that translates visual canine skin conditions into localized Indian treatment protocols. Built using a contrastive linear projection bridge between Inhouse ViT and BERT models , backed by a knowledge grounded Maker Checker data synthesis pipeline.
+* **PETSYNC** : Full-stack dog health assistant combining computer vision models (ViT breed classifier and CNN skin diagnostician) with a local hybrid RAG (FAISS + BM25) veterinary chatbot.
 
 * **CAMPUS FACILITY PORTAL** : A secure campus feedback portal featuring one-way cryptographic hashing for user privacy and AI driven content moderation.
 
