@@ -2,28 +2,18 @@
 
 # Richard Shaji Mekkaden
 
-**BTech CSE (S6, Class of 2028) · Applied ML, Computer Vision & Python**
+**Applied ML, Computer Vision & Full-Stack Engineering**  
+<sub>BTech CSE (S6, Class of 2028) · MITS Kochi · CGPA 9.27</sub>
 
-`DATA IN.` `PRODUCT OUT.`
+<br />
 
-<p>
-  <a href="https://mekkaden.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-mekkaden.github.io-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/richard-shaji-mekkaden-8a877b2a7/">
-    <img src="https://img.shields.io/badge/LinkedIn-Richard%20Shaji%20Mekkaden-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:richardbluedio@gmail.com">
-    <img src="https://img.shields.io/badge/Email-richardbluedio%40gmail.com-1a1a1a?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+[mekkaden.github.io](https://mekkaden.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/richard-shaji-mekkaden-8a877b2a7/) &nbsp;·&nbsp; [richardbluedio@gmail.com](mailto:richardbluedio@gmail.com)
 
 </div>
 
 ---
 
-S6 Computer Science undergraduate at **Muthoot Institute of Technology & Science, Kochi** (`CGPA: 9.27`).  
-I work across computer vision, graph/data mining, and full-stack engineering — turning raw data into fast, usable software.
+I build across computer vision, graph & data mining, and full-stack web engineering — turning raw data into fast, usable software.
 
 ---
 
@@ -50,12 +40,12 @@ I work across computer vision, graph/data mining, and full-stack engineering —
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Java` · `C` · `SQL` |
-| **AI & Data** | `YOLO-Pose` · `OpenCV` · `ViT` · `Scikit-Learn` · `FAISS` · `NetworkX` · `DuckDB` |
-| **Web & Infra** | `Next.js` · `React` · `FastAPI` · `Node.js` · `PostgreSQL` · `MongoDB` · `Docker` |
+| **Languages** | Python, TypeScript, JavaScript, Java, C, SQL |
+| **AI & Data** | YOLO-Pose, OpenCV, ViT, Scikit-Learn, FAISS, NetworkX, DuckDB |
+| **Web & Infra** | Next.js, React, FastAPI, Node.js, PostgreSQL, MongoDB, Docker |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,nodejs,postgres,duckdb,docker,linux,git&theme=dark" alt="Tech Stack" height="36" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,nodejs,postgres,duckdb,docker,linux,git&theme=dark" alt="Tech Stack" height="34" />
 </p>
 
 ---
