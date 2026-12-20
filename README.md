@@ -59,6 +59,4 @@ I build across computer vision, graph & data mining, and full-stack web engineer
 <p align="left">
   <img src="https://skillicons.dev/icons?i=ae,ps&theme=dark" alt="After Effects, Photoshop" height="34" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" alt="Android" height="34" />
-  <img src="./assets/magisk.svg" alt="Magisk" height="34" />
-  <img src="./assets/twrp.svg" alt="TWRP" height="34" />
 </p>
