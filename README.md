@@ -45,7 +45,7 @@ I build across computer vision, graph & data mining, and full-stack web engineer
 | **Web & Infra** | Next.js, React, FastAPI, Node.js, PostgreSQL, MongoDB, Docker |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,nodejs,postgres,duckdb,docker,linux,git&theme=dark" alt="Tech Stack" height="34" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,nodejs,postgres,mongodb,docker,linux,git&theme=dark" alt="Tech Stack" height="34" />
 </p>
 
 ---
