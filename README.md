@@ -57,7 +57,8 @@ I build across computer vision, graph & data mining, and full-stack web engineer
 - **Off-screen** — Video editing in After Effects & Photoshop, Android modding (Magisk, custom ROMs, Fastboot/TWRP), Pokémon figure clay sculpting, and long motorcycle rides.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ae,ps,android&theme=dark" alt="After Effects, Photoshop, Android" height="34" />
+  <img src="https://skillicons.dev/icons?i=ae,ps&theme=dark" alt="After Effects, Photoshop" height="34" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" alt="Android" height="34" />
   <img src="./assets/magisk.svg" alt="Magisk" height="34" />
   <img src="./assets/twrp.svg" alt="TWRP" height="34" />
 </p>
