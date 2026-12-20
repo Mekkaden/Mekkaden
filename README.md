@@ -1,37 +1,67 @@
-<h1 align="center">RICHARD</h1>
+<div align="center">
 
-## ONGOING PUBLIC PROJECTS
+# Richard Shaji Mekkaden
 
-* **PROJECT ULTIMATUM** : Project Ultimatum is a high-performance web application built for serious athletes to track progressive overload and mechanical tension. Engineered with Next.js, React, and Prisma, it features real-time 1RM (One Rep Max) calculation, dynamic data visualization, and a brutalist, distraction-free UI
+**BTech CSE (S6, Class of 2028) · Applied ML, Computer Vision & Python**
 
-* **PETSYNC** : Full-stack dog health assistant combining computer vision models (ViT breed classifier and CNN skin diagnostician) with a local hybrid RAG (FAISS + BM25) veterinary chatbot.
+`DATA IN.` `PRODUCT OUT.`
 
-* **CAMPUS FACILITY PORTAL** : A secure campus feedback portal featuring one-way cryptographic hashing for user privacy and AI driven content moderation.
-
-* **SKILLSPHERE** : A peer to peer campus marketplace built for students to buy, sell, and offer services.
-
-* **DECISION ROOM** : A web app that helps users make tough choices using the Law of Regrets.
-
-<br>
-
-## TECH STACK
-
-I like building full stack web apps, moving between the PERN and MERN stacks, and styling with Tailwind. I also manage databases like Oracle, and build out core logic and system level stuff with C and Java when needed.
-
-<br>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,tailwind,nodejs,postgres,mongo,java,c" alt="Tech Stack" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />
+<p>
+  <a href="https://mekkaden.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-mekkaden.github.io-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/richard-shaji-mekkaden-8a877b2a7/">
+    <img src="https://img.shields.io/badge/LinkedIn-Richard%20Shaji%20Mekkaden-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:richardbluedio@gmail.com">
+    <img src="https://img.shields.io/badge/Email-richardbluedio%40gmail.com-1a1a1a?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
-<br>
 
-## TOOLS
+</div>
 
-I'm comfortable moving around the terminal, managing my own environments, and shipping deployments fast via Vercel and Render. Outside of coding, I handle serious video and photo editing, mostly living in After Effects. I'm also  into Android modding : rooting devices, messing with Fastboot/TWRP, and currently daily driving crDroid.
+---
 
-<br>
+S6 Computer Science undergraduate at **Muthoot Institute of Technology & Science, Kochi** (`CGPA: 9.27`).  
+I work across computer vision, graph/data mining, and full-stack engineering — turning raw data into fast, usable software.
+
+---
+
+### Selected Work
+
+- **[`Penalty.mod`](https://github.com/Mekkaden/Penalty.mod)** — Goalkeeper penalty scouting engine using 17-point COCO `YOLO-Pose` extraction, NumPy biomechanical kinematics (stutter-step deceleration, hip tilt, torso lean), and Decision Tree `IF -> THEN` rule mining served via FastAPI, PostgreSQL & Next.js.
+- **[`ChainLens.log`](https://github.com/Mekkaden/ChainLens.log)** — Explainable Ethereum wallet risk intelligence platform scoring 370k+ transactions (`0–100`) in DuckDB (`DECIMAL(38,18)`) using Tarjan's SCC, value-weighted PageRank, scatter-gather smurfing, OFAC 1-hop exposure, and Apriori rules in a 7-tab Streamlit dashboard.
+- **[`PetSync.ai`](https://github.com/Mekkaden/PetSync.ai)** *(IIT Patna Internship Project)* — Veterinary health assistant combining a Vision Transformer (ViT) dog breed classifier with a local hybrid `FAISS + BM25` RAG clinical chatbot and Next.js / Flask microservices.
+- **[`Ultimatum.sys`](https://github.com/Mekkaden/Ultimatum.sys)** — Progressive overload & mechanical tension tracker with real-time 1RM analytics, converted to mobile via Ionic Capacitor ([ultimatum.website](https://ultimatum.website)).
+
+<details>
+<summary>More Repositories</summary>
+
+- **[`SkillNet.io`](https://github.com/Mekkaden/SkillNet.io)** — Peer-to-peer campus marketplace and gig platform for students.
+- **[`CampusPortal.hash`](https://github.com/Mekkaden/CampusPortal.hash)** — Anonymous campus feedback portal using one-way cryptographic hashing and AI content moderation.
+- **[`DecisionRoom.sim`](https://github.com/Mekkaden/DecisionRoom.sim)** — Interactive decision-making app modeled on the Law of Regrets.
+- **[`Downloads.exe`](https://github.com/Mekkaden/Downloads.exe)** — Node.js background service for automated file organization.
+
+</details>
+
+---
+
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Java` · `C` · `SQL` |
+| **AI & Data** | `YOLO-Pose` · `OpenCV` · `ViT` · `Scikit-Learn` · `FAISS` · `NetworkX` · `DuckDB` |
+| **Web & Infra** | `Next.js` · `React` · `FastAPI` · `Node.js` · `PostgreSQL` · `MongoDB` · `Docker` |
+
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=bash,docker,github,linux,ae,vercel" alt="Tools" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" alt="Android" height="48" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,fastapi,nextjs,react,nodejs,postgres,duckdb,docker,linux,git&theme=dark" alt="Tech Stack" height="36" />
 </p>
-<br>
+
+---
+
+### Background
+
+- **Freelance Web Developer** *(2025 – Present)* — Built and deployed client platforms including [banakia.com](https://banakia.com/) and [kspetmart.in](https://www.kspetmart.in/).
+- **Social Media Lead · ACM Student Chapter, MITS** *(2024 – Present)* — Technical outreach and event logistics across workshops and coding contests.
+- **Off-screen** — Video editing in After Effects, Android modding (custom ROMs, Fastboot/TWRP), and long motorcycle rides.
