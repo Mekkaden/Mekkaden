@@ -54,4 +54,10 @@ I build across computer vision, graph & data mining, and full-stack web engineer
 
 - **Freelance Web Developer** *(2025 – Present)* — Built and deployed client platforms including [banakia.com](https://banakia.com/) and [kspetmart.in](https://www.kspetmart.in/).
 - **Social Media Lead · ACM Student Chapter, MITS** *(2024 – Present)* — Technical outreach and event logistics across workshops and coding contests.
-- **Off-screen** — Video editing in After Effects, Android modding (custom ROMs, Fastboot/TWRP), and long motorcycle rides.
+- **Off-screen** — Video editing in After Effects & Photoshop, Android modding (Magisk, custom ROMs, Fastboot/TWRP), Pokémon figure clay sculpting, and long motorcycle rides.
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ae,ps,android&theme=dark" alt="After Effects, Photoshop, Android" height="34" />
+  <img src="./assets/magisk.svg" alt="Magisk" height="34" />
+  <img src="./assets/twrp.svg" alt="TWRP" height="34" />
+</p>
